@@ -372,7 +372,7 @@ prototypeRefliLoginPage opts url mhTexts@MainHeaderTexts {..} nbTexts lfTexts ac
 -- HTTP status code page.
 prototypeRefliError400Page :: RefliDocumentOptions -> Text -> Html
 prototypeRefliError400Page opts err = do
-  prototypeRefliErrorPageLang opts title400 $ do
+  prototypeRefliErrorPageLang opts "en" title400 $ do
     H.p $ H.code $ H.text err
     H.p $ H.text $ "EN: " <> message400En
     H.p $ H.text $ "FR: " <> message400Fr
@@ -380,22 +380,22 @@ prototypeRefliError400Page opts err = do
 
 prototypeRefliError401PageEn :: RefliDocumentOptions -> Html
 prototypeRefliError401PageEn opts = do
-  prototypeRefliErrorPageLang opts title401 $
+  prototypeRefliErrorPageLang opts "en" title401 $
     H.p $ message401En "en"
 
 prototypeRefliError401PageFr :: RefliDocumentOptions -> Html
 prototypeRefliError401PageFr opts = do
-  prototypeRefliErrorPageLang opts title401 $
+  prototypeRefliErrorPageLang opts "fr" title401 $
     H.p $ message401Fr "fr"
 
 prototypeRefliError401PageNl :: RefliDocumentOptions -> Html
 prototypeRefliError401PageNl opts = do
-  prototypeRefliErrorPageLang opts title401 $
+  prototypeRefliErrorPageLang opts "nl" title401 $
     H.p $ message401Nl "nl"
 
 prototypeRefliError401Page :: RefliDocumentOptions -> Html
 prototypeRefliError401Page opts = do
-  prototypeRefliErrorPageLang opts title401 $ do
+  prototypeRefliErrorPageLang opts "en" title401 $ do
     H.p $ do
       H.text $ "EN: "
       message401En "en" -- Is it really useful to have this lang argument ?
@@ -408,52 +408,52 @@ prototypeRefliError401Page opts = do
 
 prototypeRefliError404PageEn :: RefliDocumentOptions -> Html
 prototypeRefliError404PageEn opts = do
-  prototypeRefliErrorPageLang opts title404 $
+  prototypeRefliErrorPageLang opts "en" title404 $
     H.p $ H.text message404En
 
 prototypeRefliError404PageFr :: RefliDocumentOptions -> Html
 prototypeRefliError404PageFr opts = do
-  prototypeRefliErrorPageLang opts title404 $
+  prototypeRefliErrorPageLang opts "fr" title404 $
     H.p $ H.text message404Fr
 
 prototypeRefliError404PageNl :: RefliDocumentOptions -> Html
 prototypeRefliError404PageNl opts = do
-  prototypeRefliErrorPageLang opts title404 $
+  prototypeRefliErrorPageLang opts "nl" title404 $
     H.p $ H.text message404Nl
 
 prototypeRefliError404Page :: RefliDocumentOptions -> Html
 prototypeRefliError404Page opts = do
-  prototypeRefliErrorPageLang opts title404 $ do
+  prototypeRefliErrorPageLang opts "en" title404 $ do
     H.p $ H.text $ "EN: " <> message404En
     H.p $ H.text $ "FR: " <> message404Fr
     H.p $ H.text $ "NL: " <> message404Nl
 
 prototypeRefliError500PageEn :: RefliDocumentOptions -> Html
 prototypeRefliError500PageEn opts = do
-  prototypeRefliErrorPageLang opts title500 $
+  prototypeRefliErrorPageLang opts "en" title500 $
     H.p $ H.text message500En
 
 prototypeRefliError500PageFr :: RefliDocumentOptions -> Html
 prototypeRefliError500PageFr opts = do
-  prototypeRefliErrorPageLang opts title500 $
+  prototypeRefliErrorPageLang opts "fr" title500 $
     H.p $ H.text message500Fr
 
 prototypeRefliError500PageNl :: RefliDocumentOptions -> Html
 prototypeRefliError500PageNl opts = do
-  prototypeRefliErrorPageLang opts title500 $
+  prototypeRefliErrorPageLang opts "nl" title500 $
     H.p $ H.text message500Nl
 
 prototypeRefliError500Page :: RefliDocumentOptions -> Html
 prototypeRefliError500Page opts = do
-  prototypeRefliErrorPageLang opts title500 $ do
+  prototypeRefliErrorPageLang opts "en" title500 $ do
     H.p $ H.text $ "EN: " <> message500En
     H.p $ H.text $ "FR: " <> message500Fr
     H.p $ H.text $ "NL: " <> message500Nl
 
-prototypeRefliErrorPageLang :: RefliDocumentOptions -> Text -> Html -> Html
-prototypeRefliErrorPageLang opts title content = do
+prototypeRefliErrorPageLang :: RefliDocumentOptions -> Text -> Text -> Html -> Html
+prototypeRefliErrorPageLang opts lang title content = do
   refliDocument
-    opts "en" "" "" $ -- TODO page title, description, ...
+    opts lang "" "" $ -- TODO page title, description, ...
       prototypeRefliCenterPage $
         div "max-50rem u-flow-c-4 u-space-after-c-4 center" $
           div "u-container u-container-vertical" $
