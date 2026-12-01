@@ -89,10 +89,10 @@
         "homepage": "https://slab-lang.org",
         "owner": "hypered",
         "repo": "slab",
-        "rev": "d471bd0170d9f0bbeadb828b35d2262849040394",
-        "sha256": "07x0cr3np6mhf74md2097fbdldz5syabbxldd06jllxapb9z2xin",
+        "rev": "80b920678b40c49052a553856d9dcb0e810dc8d9",
+        "sha256": "1zisb76wp67d81ykknzb2msyvw13nsyk1rn5bs53shsn6gr4bvx2",
         "type": "tarball",
-        "url": "https://github.com/hypered/slab/archive/d471bd0170d9f0bbeadb828b35d2262849040394.tar.gz",
+        "url": "https://github.com/hypered/slab/archive/80b920678b40c49052a553856d9dcb0e810dc8d9.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     }
 }

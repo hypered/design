@@ -8,7 +8,7 @@ in
   nixpkgs.mkShell {
     buildInputs = [
       (import sources.red).wrapped-binaries
-      (import sources.slab).binaries
+      (import sources.slab { }).binaries
       nixpkgs.busybox # for httpd
       nixpkgs.dart-sass
     ];

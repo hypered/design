@@ -9,7 +9,7 @@ in
     src = ./.;
     buildInputs = [
       (import sources.red).wrapped-binaries
-      (import sources.slab).binaries
+      (import sources.slab { }).binaries
       nixpkgs.sass
       nixpkgs.glibcLocales
     ];
