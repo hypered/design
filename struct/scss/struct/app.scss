@@ -103,15 +103,22 @@ i.mb-i {
   font-style: italic;
 }
 
-// We reuse the menu dropdown mechanism, but this is not right:
-// we want only one active menu dropdown at a time, but here we want
-// to allow multiple folded texts to be unfolded at the same time.
-.menu-item .menu-dropdown-content-mb {
-  display: none;
+.mb-folded > summary {
+  margin: 0 -0.5em;
+  padding: 12px 0.5em;
+  cursor: pointer;
 }
 
-.menu-item:focus .menu-dropdown-content-mb {
-  display: block;
+.mb-folded > summary:hover {
+  background-color: #F5F5F5;
+}
+
+.mb-folded > summary:focus-visible {
+  outline: 2px solid #666;
+  outline-offset: -2px;
+}
+
+.mb-folded > div {
   padding-left: 2em;
   border-left: 4px solid #DFDFDF;
 }

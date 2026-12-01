@@ -44,10 +44,9 @@ html(dir="ltr", lang="en")
                         dt <dfn title="This text is present in the Refli knowledge base">Refli Concepts ✓</dfn>
                         dd <a href="/en/concepts">View in the knowledge base</a>
 
-                .menu-item(tabindex="-1")
-                    i.menu-mask(tabindex="-1")
-                    a.menu-dropdown Préambule
-                    .menu-dropdown-content-mb
+                details.mb-folded
+                    summary Préambule
+                    div
 
                         p.first PHILIPPE, Roi des Belges,
                         p.second A tous, présents et à venir, Salut.
@@ -91,10 +90,9 @@ html(dir="ltr", lang="en")
                         | Art. 6.
                     | Le ministre qui a les Indépendants dans ses attributions, est chargé de l'exécution du présent arrêté.
 
-                .menu-item(tabindex="-1")
-                    i.menu-mask(tabindex="-1")
-                    a.menu-dropdown Signature
-                    .menu-dropdown-content-mb
+                details.mb-folded
+                    summary Signatures
+                    div
 
                         p.first Donné à Bruxelles, le 15 juillet 2016.
                         p PHILIPPE
