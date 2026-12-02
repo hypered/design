@@ -126,15 +126,21 @@ i.mb-i {
 .mb-pairs {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(10ch, 1fr));
-  grid-gap: 1em;
+  grid-gap: var(--space-2xs) 1em;
 }
 
 .mb-pairs dt {
   grid-column-start: 1;
   /* I should separate layouting and styling. */
   font-weight: 500;
+  line-height: 1.5em;
 }
 
 .mb-pairs dd {
   grid-column-start: span 1;
+  line-height: 1.5em;
+}
+
+.mb-pairs dd > * + * {
+  margin-top: var(--space-3xs);
 }
