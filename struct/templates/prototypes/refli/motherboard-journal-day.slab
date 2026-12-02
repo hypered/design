@@ -1,0 +1,171 @@
+include ../../layouts/refli/page.slab
+page
+    with canonical
+        link(rel="canonical", href="https://refli.be/fr/lex/journal/2026/12/01")
+
+    with titl
+        title Moniteur belge du 1er décembre 2026
+
+    .flow-all
+      h3 Lex Iterata
+      small.breadcrumb Moniteur belge 2026-12-01
+    .c-text.flow-all.limit-42em.legislation
+      h1 Moniteur belge du 1er décembre 2026
+      div
+        dl.mb-pairs
+          dt Sommaire
+          dd D'après les pages du Moniteur belge: <a href="https://www.ejustice.just.fgov.be/cgi/summary.pl?language=fr&amp;sum_date=2026-12-01&amp;s_editie=1&amp;view_numac=">édition&nbsp;1</a>, <a href="https://www.ejustice.just.fgov.be/cgi/summary.pl?language=fr&amp;sum_date=2026-12-01&amp;s_editie=2&amp;view_numac=">édition&nbsp;2</a>
+          dt Publication
+          dd 01-12-2026, 2&nbsp;éditions
+          dt Textes
+          dd 61
+          dt Rubriques
+          dd
+            div Édition&nbsp;1: <a href="#section-1">Lois, décrets, ordonnances et règlements</a>&nbsp;(2)
+            div Édition&nbsp;2: <a href="#section-2">Lois, décrets, ordonnances et règlements</a>&nbsp;(7)
+            div Édition&nbsp;2: <a href="#section-3">Autres arrêtés</a>&nbsp;(13)
+            div Édition&nbsp;2: <a href="#section-4">Avis officiels</a>&nbsp;(38)
+            div Édition&nbsp;2: <a href="#section-5">Annexe au Moniteur belge</a>&nbsp;(1)
+          dt PDFs
+          dd
+            div Version originale: <a href="https://www.ejustice.just.fgov.be/mopdf/2026/12/01_1.pdf">édition&nbsp;1</a>, <a href="https://www.ejustice.just.fgov.be/mopdf/2026/12/01_2.pdf">édition&nbsp;2</a>
+            div Sommaire: <a href="https://www.ejustice.just.fgov.be/mopdf/2026/12/01_1S.pdf">édition&nbsp;1</a>, <a href="https://www.ejustice.just.fgov.be/mopdf/2026/12/01_2S.pdf">édition&nbsp;2</a>
+    .c-content.flow-all.u-flow-c-4.limit-42em
+      h4(id="section-1") Édition 1 · Lois, décrets, ordonnances et règlements
+    .c-text.limit-42em
+      .mb-entry
+        .mb-num
+          p 1.
+        .mb-grow
+          p 26 octobre 2026. - Arrêté ministériel portant exécution de l'article 46 de l'arrêté du Collège réuni de la Commission communautaire commune du 23 juin 2022 portant le règlement général de la comptabilité des CPAS
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 62854 · Région de Bruxelles-Capitale
+            p
+              small
+                span
+                  a(href="/fr/lex/2026008655") Voir
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026008655") Moniteur
+      .mb-entry
+        .mb-num
+          p 2.
+        .mb-grow
+          p 26 octobre 2026. - Arrêté des membres du Collège réuni de la Commission communautaire commune compétents pour l'Action sociale et la Santé
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 63098 · Région de Bruxelles-Capitale · Commission communautaire commune de Bruxelles-Capitale
+            p
+              small
+                span
+                  a(href="/fr/lex/2026008704") Voir
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026008704") Moniteur
+    .c-content.flow-all.u-flow-c-4.limit-42em
+      h4(id="section-2") Édition 2 · Lois, décrets, ordonnances et règlements
+    .c-text.limit-42em
+      .mb-entry
+        .mb-num
+          p 1.
+        .mb-grow
+          p 16 novembre 2026. - Loi modifiant diverses dispositions relatives à l'indignité successorale
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 63331 · Service public fédéral Justice
+            p
+              small
+                span
+                  a(href="/fr/lex/2026008837") Voir
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026008837") Moniteur
+      .mb-entry
+        .mb-num
+          p 2.
+        .mb-grow
+          p 9 juillet 2026. - Arrêté royal visant l'octroi de subventions par l'Agence Fédérale pour l'Accueil des Demandeurs d'Asile dans le cadre des projets CONEX
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 63331 · Service public fédéral Intérieur
+            p
+              small
+                span
+                  a(href="/fr/lex/2026006466") Voir
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026006466") Moniteur
+    .c-content.flow-all.u-flow-c-4.limit-42em
+      h4(id="section-3") Édition 2 · Autres arrêtés
+    .c-text.limit-42em
+      .mb-entry
+        .mb-num
+          p 8.
+        .mb-grow
+          p 16 novembre 2026. - Arrêté ministériel modifiant l'arrêté ministériel du 11 janvier 2022 relatif à la désignation du président, des vice-présidents et des membres du conseil d'administration et du comité scientifique de l'Institut royal supérieur de Défense
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 63437 · Ministère de la Défense
+            p
+              small
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026008765") Moniteur
+      .mb-entry
+        .mb-num
+          p 9.
+        .mb-grow
+          p Juridictions du travail. - Nomination
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 63438 · Service public fédéral Emploi, Travail et Concertation sociale
+            p
+              small
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026202981") Moniteur
+    .c-content.flow-all.u-flow-c-4.limit-42em
+      h4(id="section-4") Édition 2 · Avis officiels
+    .c-text.limit-42em
+      .mb-entry
+        .mb-num
+          p 21.
+        .mb-grow
+          p Avis prescrit par l'article 74 de la loi spéciale du 6 janvier 1989
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 63446 · Cour constitutionnelle
+            p
+              small
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026008617") Moniteur
+      .mb-entry
+        .mb-num
+          p 22.
+        .mb-grow
+          p Avis prescrit par l'article 74 de la loi spéciale du 6 janvier 1989
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 63447 · Cour constitutionnelle
+            p
+              small
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026008654") Moniteur
+    .c-content.flow-all.u-flow-c-4.limit-42em
+      h4(id="section-5") Édition 2 · Annexe au Moniteur belge
+    .c-text.limit-42em
+      .mb-entry
+        .mb-num
+          p 59.
+        .mb-grow
+          p Liste des entités enregistrées pour lesquelles il a été procédé, au sein de la Banque-Carrefour des Entreprises, à l'arrêt de la radiation d'office de l'adresse du siège
+          .mb-second-line.mb-second-line--dense
+            p
+              small Page 63538 · Service public fédéral Economie, P.M.E., Classes moyennes et Énergie
+            p
+              small
+                span
+                  a(href="https://www.ejustice.just.fgov.be/cgi/article.pl?language=fr&lg_txt=f&sum_date=2026-12-01&numac_search=2026203147") Moniteur
+    br
+    br
+    p
+      small.breadcrumb Autres jours de décembre:
+      small &#32;<span>1</span> <a href="/fr/lex/journal/2026/12/02">2</a>
+    p
+      small.breadcrumb Autres mois:
+      small &#32;<a href="/fr/lex/journal/2026/11/03">novembre</a>
